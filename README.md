@@ -38,7 +38,7 @@ Je suis **Jérémy Ottavy**, développeur web full stack junior en formation à 
 
 ### Projets
 
-**[Sonoma](https://github.com/jottavy)** · *En cours*  
+**[Sonoma](https://github.com/jottavy/sonoma)** · *En cours*  
 Plateforme collaborative permettant aux invités d'une soirée de proposer et voter des morceaux sans compte.
 
 **[La Remise](https://github.com/jottavy)**  
